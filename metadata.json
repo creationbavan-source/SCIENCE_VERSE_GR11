@@ -1,0 +1,6 @@
+{
+  "name": "BIOVERSE 3D",
+  "description": "Futuristic 3D interactive Grade 11 Science educational laboratory for Sri Lankan syllabus Chapter 01: Living Tissues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
